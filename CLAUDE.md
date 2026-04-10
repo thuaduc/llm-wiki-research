@@ -1,7 +1,8 @@
 # CLAUDE.md — Research Wiki Schema
 
 This file defines how this wiki is structured and how you (Claude) should operate on it.
-**Read this file completely at the start of every session before doing anything else.**
+**Read this file and `research-goal.md` completely at the start of every session before doing anything else.**
+The research goal defines your north star — use it to prioritize what to extract during ingest, what to emphasize in summaries, and what connections to surface.
 
 ---
 
