@@ -24,7 +24,7 @@ The research explores whether **topology-aware architectures** — policies that
 **In scope:**
 
 - Simulation-based reinforcement learning for humanoid whole-body control (locomotion and manipulation)
-- Topology-aware and structure-aware policy architectures: GNNs, equivariant networks, transformers applied to robot bodies
+- Topology-aware and structure-aware policy architectures: GNNs and transformers applied to robot bodies
 - Sample efficiency and generalization as evaluation axes
 - Sim-to-real transfer methods and their relationship to policy architecture
 - Literature on deep RL for continuous control, robot learning, and kinematic graph representations
@@ -35,6 +35,7 @@ The research explores whether **topology-aware architectures** — policies that
 - Non-humanoid robot morphologies (unless directly relevant to architectural insights)
 - Perception-heavy pipelines (vision, language, multimodal) — focus is on proprioceptive control
 - Reward engineering or task design as a primary research axis
+- Geometric equivariance (SE(3), E(n), subequivariance) — not a focus of this research
 
 ---
 
@@ -50,7 +51,7 @@ The research explores whether **topology-aware architectures** — policies that
 ## Constraints and Preferences
 
 - Prefer papers with **empirical results** on continuous control benchmarks (MuJoCo, IsaacGym, HumanoidBench, etc.); always note the environment, number of seeds, and compute scale when reported
-- **Highest priority**: papers addressing sim-to-real transfer, kinematic graph structure in policy learning, equivariance/symmetry in locomotion, or attention over robot body parts
+- **Highest priority**: papers addressing sim-to-real transfer, kinematic graph structure in policy learning, or attention over robot body parts
 - Note **code availability** for all papers — reproducibility matters
 - Prefer post-2020 work; include older foundational papers only when they directly inform current approaches
 - When sources conflict, note the disagreement explicitly rather than papering over it

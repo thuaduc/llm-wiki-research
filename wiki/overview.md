@@ -2,7 +2,7 @@
 type: overview
 date_created: 2026-04-10
 date_updated: 2026-04-10
-tags: [humanoid-locomotion, graph-neural-networks, equivariance, reinforcement-learning]
+tags: [humanoid-locomotion, graph-neural-networks, reinforcement-learning]
 ---
 
 # Research Overview
@@ -22,14 +22,14 @@ Simulation-based reinforcement learning for humanoid whole-body control, with a 
 
 ## Working Thesis
 
-Flat MLP policies that process robot observations as unstructured vectors impose an inductive bias mismatch for articulated robots, whose bodies have well-defined graph structure. **Kinematic graph-based policies** — which propagate information along the physical connectivity of the robot before predicting actions — should learn faster and generalize better. Whether adding **geometric equivariance** (SE(3)/subequivariance) on top of graph structure provides further benefit at humanoid scale is an open question.
+Flat MLP policies that process robot observations as unstructured vectors impose an inductive bias mismatch for articulated robots, whose bodies have well-defined graph structure. **Kinematic graph-based policies** — which propagate information along the physical connectivity of the robot before predicting actions — should learn faster and generalize better.
 
 ---
 
 ## Key Themes
 
-- Graph neural networks as policy networks for articulated robots (NerveNet, URMA, HEPi, Subequivariant RL)
-- Equivariant networks for geometric structure in robot control (EGNN, SE(3)-Transformer, PONITA, HEPi)
+- Graph neural networks as policy networks for articulated robots (NerveNet, URMA)
+- Transformers over body parts and joints for robot control
 - Simulation-based training and sim-to-real transfer for humanoid locomotion
 - Sample efficiency and generalization as the primary evaluation axes
 - Multi-embodiment generalization as a test of structural understanding (URMA, URMAv2, NerveNet)
@@ -39,7 +39,6 @@ Flat MLP policies that process robot observations as unstructured vectors impose
 ## Open Questions
 
 - Does kinematic graph structure improve sample efficiency on HumanoidBench compared to MLP?
-- Does equivariance (SE(3) or subequivariant) add value beyond graph structure alone for locomotion?
 - What graph topology is best for the Unitree H1: pure kinematic tree, augmented with virtual nodes, or attention-based?
 - Do graph-based policies improve on manipulation tasks (harder coordination) more than locomotion?
 - How does oversmoothing/oversquashing affect deep GNN policies on long kinematic chains?
